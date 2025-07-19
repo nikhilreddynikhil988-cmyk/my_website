@@ -1,0 +1,148 @@
+GET http://localhost:3500/userapi/get-users
+
+
+###
+GET http://localhost:3500/userapi/get-users/1
+###
+
+
+POST http://localhost:3500/userapi/create-user
+Content-Type: application/json
+
+{
+  "id": 103,
+  "name": "John Doe",
+  "email": "sgfsgd"
+}
+###
+
+
+PUT http://localhost:3500/userapi/update-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Johnsss kela",
+  "email": "sssss"
+}
+###
+
+DELETE http://localhost:3500/userapi/delete-user/1
+
+
+
+#####################angular#####################
+
+
+###
+GET http://localhost:3500/angular/get-users
+
+
+###
+GET http://localhost:3500/angular/get-users/1
+###
+
+
+POST http://localhost:3500/angular/create-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "sgfsgd",
+  "corce": "angular"
+}
+###
+
+
+PUT http://localhost:3500/angular/update-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Johnsss kela",
+  "email": "sssss",
+  "corce": "angular"
+}
+###
+
+DELETE http://localhost:3500/angular/delete-user/1
+
+
+
+
+####################react#####################
+
+
+
+
+
+####
+GET http://localhost:3500/react/get-users
+###
+GET http://localhost:3500/react/get-users/1
+###
+POST http://localhost:3500/react/create-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "sgfsgd",
+  "corce": "react"
+}
+###
+PUT http://localhost:3500/react/update-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Johnsss kela",
+  "email": "sssss",
+  "corce": "react"
+}
+###
+DELETE http://localhost:3500/react/delete-user/1
+
+
+
+
+
+#####################vue#####################
+
+
+
+
+
+###
+GET http://localhost:3500/vue/get-users
+###
+GET http://localhost:3500/vue/get-users/1
+###
+
+
+
+
+POST http://localhost:3500/vue/create-user
+Content-Type: application/json
+
+
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "sgfsgd",
+  "corce": "vue"
+}
+###
+PUT http://localhost:3500/vue/update-user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Johnsss kela",
+  "email": "sssss",
+  "corce": "vue"
+}
+###
+DELETE http://localhost:3500/vue/delete-user/1
+###
